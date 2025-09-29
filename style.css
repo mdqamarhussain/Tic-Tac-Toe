@@ -1,0 +1,124 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+h1 {
+    color: #14b8a6;
+    font-size: 4rem;
+    margin: 2rem 0 1rem 0;
+    text-shadow: 1px 1px 2px #14b8a633;
+}
+
+body {
+    background-color: #e0f9f3;
+    text-align: center;
+}
+
+.container {
+    height: 70vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.game {
+    height: 60vmin;
+    width: 60vmin;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 1.5vmin;
+}
+
+.box {
+    height: 18vmin;
+    width: 18vmin;
+    border-radius: 1rem;
+    border: none;
+    box-shadow: 0 0 1rem rgba(0,0,0,0.06);
+    font-size: 8vmin;
+    color: #ff7849;
+    background-color: #fff;
+    transition: background 0.2s, color 0.2s;
+}
+
+
+#reset-btn {
+    padding: 1rem;
+    font-size: 1.25rem;
+    background-color: #14b8a6;
+    color: #fff;
+    border-radius: 1rem;
+    border: none;
+    font-weight: bold;
+    box-shadow: 0 2px 8px rgba(20,184,166,0.08);
+    transition: background 0.2s, color 0.2s;
+}
+
+#new-btn {
+    padding: 1rem;
+    font-size: 1.25rem;
+    background-color: #14b8a6;
+    color: #fff;
+    border-radius: 1rem;
+    border: none;
+    font-weight: bold;
+    box-shadow: 0 2px 8px rgba(20,184,166,0.08);
+    transition: background 0.2s, color 0.2s;
+}
+
+#msg {
+    color: #ff7849;
+    font-size: 5vmin;
+    text-shadow: 1px 1px 2px #14b8a633;
+}
+
+.msg-container {
+    height: 100vmin;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 4rem;
+}
+
+.hide {
+    display: none;
+}
+
+/* Responsive styles for mobile devices */
+@media (max-width: 600px) {
+    .container {
+        padding: 2vw 0;
+        flex-direction: column;
+    }
+    .game {
+        width: 96vw;
+        height: 96vw;
+        gap: 2vw;
+        max-width: 98vw;
+        max-height: 98vw;
+    }
+    .box {
+        width: 28vw;
+        height: 28vw;
+        font-size: 12vw;
+        border-radius: 2vw;
+    }
+    #msg {
+        font-size: 8vw;
+    }
+    #reset-btn, #new-btn {
+        width: 80vw;
+        font-size: 1.1rem;
+        padding: 0.8rem;
+        border-radius: 2vw;
+    }
+    .msg-container {
+        gap: 2rem;
+        height: auto;
+        min-height: 60vh;
+    }
+}
